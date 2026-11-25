@@ -15,14 +15,14 @@ Add, select, and remove projects from the UI.
 
 ## Tasks
 
-- [ ] Render the project list
-- [ ] Add-project form with an absolute path and optional name
-- [ ] Default the name to the directory basename on the server
-- [ ] Remove button with confirmation
-- [ ] Select a project for the chat list
+- [x] Render the project list
+- [-] Add-project form with an absolute path and optional name
+- [x] Default the name to the directory basename on the server
+- [-] Remove button with confirmation
+- [x] Select a project for the chat list
 
 ## Done when
 
-- [ ] Projects can be added and removed from the UI
-- [ ] The list refreshes from the backend
-- [ ] Invalid paths show an error
+- [x] Projects can be added and removed from the UI
+- [x] The list refreshes from the backend
+- [x] Invalid paths show an error
