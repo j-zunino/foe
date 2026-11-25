@@ -28,7 +28,14 @@ export default defineConfig(
             },
         },
         settings: {
-            "import-x/extensions": [".js", ".mjs", ".cjs", ".jsx", ".ts", ".tsx"],
+            "import-x/extensions": [
+                ".js",
+                ".mjs",
+                ".cjs",
+                ".jsx",
+                ".ts",
+                ".tsx",
+            ],
             "import-x/resolver-next": [
                 createTypeScriptImportResolver({
                     project: "./tsconfig.json",
@@ -56,10 +63,8 @@ export default defineConfig(
                                 "Import the file that defines the symbol, not a feature folder or index.",
                         },
                         {
-                            regex:
-                                "^@/(features|components|components/ui|lib|hooks)$",
-                            message:
-                                "Import a specific file, not a folder.",
+                            regex: "^@/(features|components|components/ui|lib|hooks)$",
+                            message: "Import a specific file, not a folder.",
                         },
                     ],
                 },
