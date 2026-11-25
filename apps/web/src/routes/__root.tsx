@@ -1,3 +1,5 @@
+import { MainSidebar } from "@/components/MainSidebar.tsx";
+import { projectQueries } from "@/features/projects/query.ts";
 import type { QueryClient } from "@tanstack/react-query";
 import { TanStackDevtools } from "@tanstack/react-devtools";
 import { ReactQueryDevtoolsPanel } from "@tanstack/react-query-devtools";
@@ -9,13 +11,22 @@ export interface RouterContext {
 }
 
 export const Route = createRootRouteWithContext<RouterContext>()({
+    loader: async ({ context }) => {
+        await context.queryClient.query({
+            ...projectQueries.list(),
+            staleTime: "static",
+        });
+    },
     component: RootComponent,
 });
 
 function RootComponent() {
     return (
         <>
-            <Outlet />
+            <div className="flex">
+                <MainSidebar />
+                <Outlet />
+            </div>
             <TanStackDevtools
                 plugins={[
                     {

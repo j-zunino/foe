@@ -10,7 +10,7 @@ Add, select, and remove projects from the UI.
 
 ## Changes
 
-- `apps/web/src/components/ProjectSidebar.tsx` (new)
+- `apps/web/src/components/MainSidebar.tsx` (new)
 - `apps/web/src/App.tsx`
 
 ## Tasks
